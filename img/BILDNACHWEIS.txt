@@ -1,0 +1,26 @@
+FOTOS: Unsplash (https://unsplash.com/license). Gefunden am 18./19.12.2026 über die Unsplash-Suche mit Filter „Free“,
+nur Fotos außerhalb der Blöcke „Sponsored images“. Vor einer Veröffentlichung jede Fotoseite öffnen und prüfen,
+dass dort „Free to use under the Unsplash License“ steht (Unsplash+ war im ausgelesenen Text nicht sicher erkennbar).
+Quelle https://images.unsplash.com/photo-<ID>, Fotoseite https://unsplash.com/photos/<Slug>
+
+hero.jpg / hero-m.jpg 1762811054950-b74e0a055c80  RETRATO INMOBILIARIO  modern-home-with-pool-and-outdoor-seating-area-_ELoYrhi3ao
+s-landscape.jpg       1783125127199-860da9744dcc  Salvo Media LLC       a-modern-house-with-a-swimming-pool-and-green-lawn-ylzGfY-xzBY
+s-interior.jpg        1618221195710-dd6b41faaea6  Spacejoy              white-and-brown-living-room-set-9M66C_w_ToM
+s-exterior.jpg        1580587771525-78b9dba3b914  Ярослав Алексеенко    white-and-brown-concrete-building-under-blue-sky-during-daytime-_TPTXZd9mOo
+owners.jpg            1781888699751-15f2b304693c  Jonathan Borba        hands-choosing-colorful-fabric-samples-from-a-design-palette-naeWaAYdKUg
+contractors.jpg       1772442198624-4fc4d7281e89  GN Group              man-reviews-blueprints-at-construction-site-9gCRnfwSkwo
+plans.jpg             1781888688940-5730c3fd5baf  Jonathan Borba        architectural-blueprints-and-a-laptop-on-a-marble-desk-rn00OVh0gEI
+p1.jpg                1631752674874-9994662712af  Reed Naliboff         a-pool-with-two-lounge-chairs-and-a-view-of-a-house-TQ4T39d5vRM
+p2.jpg                1583847268964-b28dc8f51f92  Minh Pham             a-living-room-filled-with-furniture-and-a-large-window-OtXADkUh3-I
+p3.jpg                1796152478651-7c8ee21ceb00  Alef Morais           swimming-pool-surrounded-by-palm-trees-FKSZBBqjNKE
+p4.jpg                1774935285453-7f23730d3125  Franco Debartolo      a-modern-living-room-with-a-leather-ottoman-and-sofa-LKI3Dd146vI
+p5.jpg                1783125127094-ea962d41ba42  Salvo Media LLC       modern-outdoor-patio-with-pool-and-contemporary-architecture-xtfvGngzrO0
+visit.jpg             1631679706909-1844bbd07221  Spacejoy              a-living-room-filled-with-furniture-and-a-mirror-c0JoR_-2x3E
+contact.jpg           1783125126717-e9c855c86a63  Salvo Media LLC       modern-outdoor-patio-with-a-swimming-pool-and-outdoor-kitchen-AhLzIPJqI-8
+
+Stockfotos, keine Arbeiten der Firma. Keine Kundenbilder verwendet.
+Inhalte aus Instagram-Bio (@luxscapedesignstudio) und www.luxscapedesignstudio.com (18.12.2026), neu formuliert:
+Landscape/Interior/Exterior Design, Homeowners + Contractors, In-Person Visits, Gebiete SD/LA/Silicon Valley/Bay Area,
+Formularfelder (Service type, Time frame, Area), kostenloses Angebot.
+NICHT übernommen: Firmenname, „8 years“, Kontaktdaten. Firmenname „Company“, Kontaktdaten Platzhalter.
+Schrift: Inter (SIL OFL), lokal in fonts/.
